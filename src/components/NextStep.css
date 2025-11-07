@@ -1,0 +1,4 @@
+input::placeholder {
+  color: #ffffff; /* blanc pur */
+  opacity: 1;     /* pour que ce soit bien visible */
+}
